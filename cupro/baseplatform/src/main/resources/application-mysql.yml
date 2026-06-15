@@ -1,0 +1,16 @@
+# ===== MySQL 数据源配置 =====
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/uav_platform?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      connection-test-query: SELECT 1
+  sql:
+    init:
+      schema-locations: classpath:sql/mysql-schema.sql
+      mode: always
+      continue-on-error: true

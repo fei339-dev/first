@@ -1,0 +1,23 @@
+server:
+  port: 8088
+spring:
+  application:
+    name: basePlatform
+  profiles:
+    active: sqlite
+  thymeleaf:
+    cache: false
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.md.basePlatform.domain
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+logging:
+  level:
+    com.md.basePlatform: DEBUG

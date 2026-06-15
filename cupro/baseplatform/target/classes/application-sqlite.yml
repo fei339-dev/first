@@ -1,0 +1,16 @@
+# ===== SQLite 数据源配置（默认） =====
+spring:
+  datasource:
+    driver-class-name: org.sqlite.JDBC
+    url: jdbc:sqlite:./uav_platform.db
+    username:
+    password:
+    hikari:
+      maximum-pool-size: 1
+      minimum-idle: 1
+      connection-test-query: SELECT 1
+  sql:
+    init:
+      schema-locations: classpath:sql/sqlite-schema.sql
+      mode: always
+      continue-on-error: true

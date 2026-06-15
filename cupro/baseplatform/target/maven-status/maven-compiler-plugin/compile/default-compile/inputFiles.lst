@@ -1,0 +1,12 @@
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\BasePlatformApplication.java
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\common\Result.java
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\config\WebMvcConfig.java
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\controller\ApiController.java
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\controller\PageController.java
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\domain\Uav.java
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\exception\GlobalExceptionHandler.java
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\exception\ServiceException.java
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\interceptor\LogInterceptor.java
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\repository\UavMapper.java
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\service\impl\UavServiceImpl.java
+D:\qq存储\cupro\cupro\baseplatform\src\main\java\com\md\basePlatform\service\UavService.java

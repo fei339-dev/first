@@ -1,0 +1,13 @@
+com\md\basePlatform\service\UavService.class
+com\md\basePlatform\common\Result.class
+com\md\basePlatform\config\WebMvcConfig.class
+com\md\basePlatform\controller\PageController.class
+com\md\basePlatform\domain\Uav.class
+com\md\basePlatform\interceptor\LogInterceptor.class
+com\md\basePlatform\exception\ServiceException.class
+com\md\basePlatform\BasePlatformApplication.class
+com\md\basePlatform\controller\ApiController.class
+com\md\basePlatform\repository\UavMapper.class
+com\md\basePlatform\service\impl\UavServiceImpl.class
+com\md\basePlatform\exception\GlobalExceptionHandler.class
+com\md\basePlatform\controller\ApiController$LoginForm.class
